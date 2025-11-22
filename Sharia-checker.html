@@ -1,0 +1,601 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.2">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="fr"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Vérificateur Sharia - Entreprises Compatibles&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>* {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>min-height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.container {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 800px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>h1 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #333;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 2.5em;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.subtitle {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #666;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.1em;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.search-box {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>#searchInput {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 18px 50px 18px 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.1em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 2px solid #ddd;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 50px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>outline: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>#searchInput:focus {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-color: #667eea;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.search-icon {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>right: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: translateY(-50%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #999;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.3em;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.result {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 25px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: fadeIn 0.5s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes fadeIn {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>from { opacity: 0; transform: translateY(-10px); }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>to { opacity: 1; transform: translateY(0); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.result.compatible {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 3px solid #48bb78;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.result.not-found {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #fff5f5;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 2px solid #fc8181;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #c53030;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.result h2 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.8em;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.result-details {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.detail-item {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(255, 255, 255, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.result.compatible .detail-item {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(255, 255, 255, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.result.not-found .detail-item {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(252, 129, 129, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.detail-label {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.85em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>opacity: 0.9;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 5px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.detail-value {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.1em;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.status-badge {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 10px 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 50px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.badge-compatible {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #48bb78;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.badge-not-found {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #fc8181;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.suggestions {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #f7fafc;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-height: 200px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow-y: auto;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.suggestion-item {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 5px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: background 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.suggestion-item:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #e2e8f0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.stats {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #f7fafc;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.stats-number {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 2.5em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #667eea;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.stats-label {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #666;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 5px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@media (max-width: 600px) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.container {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>padding: 25px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>h1 {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>font-size: 1.8em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>.result-details {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>grid-template-columns: 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1&gt;🕌 Vérificateur Sharia&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="subtitle"&gt;Vérifiez si une entreprise est compatible avec les principes financiers islamiques&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="search-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;input<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>type="text"<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>id="searchInput"<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>placeholder="Rechercher une entreprise (ex: Apple, Tesla, Microsoft...)"</p>
+<p class="p1"><span class="Apple-converted-space">                </span>autocomplete="off"</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="search-icon"&gt;🔍&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="suggestions" class="suggestions" style="display: none;"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="result" class="result"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="stats"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="stats-number" id="totalCompanies"&gt;0&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="stats-label"&gt;Entreprises Sharia-compatibles dans notre base&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Base de données complète des entreprises Sharia-compatibles</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const shariaCompanies = [</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'NVIDIA CORP', isin: 'US67066G1040', country: 'États-Unis', sector: 'Technologie - Semi-conducteurs GPU', ticker: 'NVDA'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'APPLE INC', isin: 'US0378331005', country: 'États-Unis', sector: 'Technologie - Électronique grand public', ticker: 'AAPL'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'MICROSOFT CORP', isin: 'US5949181045', country: 'États-Unis', sector: 'Technologie - Logiciels &amp; Cloud', ticker: 'MSFT'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'AMAZON.COM INC', isin: 'US0231351067', country: 'États-Unis', sector: 'Commerce en ligne &amp; Cloud', ticker: 'AMZN'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ALPHABET INC-CL A', isin: 'US02079K3059', country: 'États-Unis', sector: 'Technologie - Internet', ticker: 'GOOGL'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'GOOGLE', isin: 'US02079K3059', country: 'États-Unis', sector: 'Technologie - Internet', ticker: 'GOOGL'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'BROADCOM INC', isin: 'US11135F1012', country: 'États-Unis', sector: 'Technologie - Semi-conducteurs', ticker: 'AVGO'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'META PLATFORMS INC', isin: 'US30303M1027', country: 'États-Unis', sector: 'Technologie - Réseaux sociaux', ticker: 'META'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'FACEBOOK', isin: 'US30303M1027', country: 'États-Unis', sector: 'Technologie - Réseaux sociaux', ticker: 'META'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'TESLA INC', isin: 'US88160R1014', country: 'États-Unis', sector: 'Automobile - Véhicules électriques', ticker: 'TSLA'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ADVANCED MICRO DEVICES', isin: 'US0079031078', country: 'États-Unis', sector: 'Technologie - Semi-conducteurs', ticker: 'AMD'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ASML HOLDING NV', isin: 'NL0010273215', country: 'Pays-Bas', sector: 'Technologie - Équipements lithographie', ticker: 'ASML'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ORACLE CORP', isin: 'US68389X1054', country: 'États-Unis', sector: 'Technologie - Bases de données', ticker: 'ORCL'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'CISCO SYSTEMS INC', isin: 'US17275R1023', country: 'États-Unis', sector: 'Technologie - Équipements réseau', ticker: 'CSCO'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SALESFORCE INC', isin: 'US79466L3024', country: 'États-Unis', sector: 'Technologie - CRM Cloud', ticker: 'CRM'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'MICRON TECHNOLOGY INC', isin: 'US5951121038', country: 'États-Unis', sector: 'Technologie - Mémoires', ticker: 'MU'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'NETFLIX INC', isin: 'US64110L1061', country: 'États-Unis', sector: 'Médias - Streaming vidéo', ticker: 'NFLX'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ADOBE INC', isin: 'US00724F1012', country: 'États-Unis', sector: 'Technologie - Logiciels créatifs', ticker: 'ADBE'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'QUALCOMM INC', isin: 'US7475251036', country: 'États-Unis', sector: 'Technologie - Semi-conducteurs mobiles', ticker: 'QCOM'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'INTEL CORP', isin: 'US4581401001', country: 'États-Unis', sector: 'Technologie - Semi-conducteurs', ticker: 'INTC'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SAMSUNG ELECTRONICS', isin: 'KR7005930003', country: 'Corée du Sud', sector: 'Technologie - Électronique', ticker: '005930'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'TOYOTA MOTOR CORP', isin: 'JP3633400001', country: 'Japon', sector: 'Automobile - Constructeur', ticker: '7203'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SONY GROUP CORP', isin: 'JP3435000009', country: 'Japon', sector: 'Technologie - Électronique &amp; Divertissement', ticker: '6758'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'JOHNSON &amp; JOHNSON', isin: 'US4781601046', country: 'États-Unis', sector: 'Santé - Pharmaceutique &amp; Dispositifs', ticker: 'JNJ'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'UNITEDHEALTH GROUP INC', isin: 'US91324P1021', country: 'États-Unis', sector: 'Santé - Assurance santé', ticker: 'UNH'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ELI LILLY &amp; CO', isin: 'US5324571083', country: 'États-Unis', sector: 'Santé - Pharmaceutique', ticker: 'LLY'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'NOVO NORDISK A/S-B', isin: 'DK0062498333', country: 'Danemark', sector: 'Santé - Diabète &amp; Obésité', ticker: 'NOVO-B'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ABBVIE INC', isin: 'US00287Y1092', country: 'États-Unis', sector: 'Santé - Pharmaceutique', ticker: 'ABBV'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'MERCK &amp; CO INC', isin: 'US58933Y1055', country: 'États-Unis', sector: 'Santé - Pharmaceutique', ticker: 'MRK'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'THERMO FISHER SCIENTIFIC INC', isin: 'US8835561023', country: 'États-Unis', sector: 'Santé - Équipements &amp; Services', ticker: 'TMO'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ABBOTT LABORATORIES', isin: 'US0028241000', country: 'États-Unis', sector: 'Santé - Dispositifs médicaux', ticker: 'ABT'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'DANAHER CORP', isin: 'US2358511028', country: 'États-Unis', sector: 'Santé - Sciences de la vie', ticker: 'DHR'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'PFIZER INC', isin: 'US7170811035', country: 'États-Unis', sector: 'Santé - Pharmaceutique', ticker: 'PFE'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'STARBUCKS CORP', isin: 'US8552441094', country: 'États-Unis', sector: 'Restauration - Cafés', ticker: 'SBUX'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'MCDONALD\'S CORP', isin: 'US5801351017', country: 'États-Unis', sector: 'Restauration - Fast-food', ticker: 'MCD'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'NIKE INC', isin: 'US6541061031', country: 'États-Unis', sector: 'Textile - Équipements sportifs', ticker: 'NKE'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ADIDAS AG', isin: 'DE000A1EWWW0', country: 'Allemagne', sector: 'Textile - Équipements sportifs', ticker: 'ADS'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'LVMH MOET HENNESSY', isin: 'FR0000121014', country: 'France', sector: 'Luxe - Conglomérat', ticker: 'MC'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'HERMES INTERNATIONAL', isin: 'FR0000052292', country: 'France', sector: 'Luxe - Maroquinerie &amp; Mode', ticker: 'RMS'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'L\'OREAL', isin: 'FR0000120321', country: 'France', sector: 'Biens de consommation - Cosmétiques', ticker: 'OR'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'COCA-COLA CO', isin: 'US1912161007', country: 'États-Unis', sector: 'Agroalimentaire - Boissons', ticker: 'KO'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'PEPSICO INC', isin: 'US7134481081', country: 'États-Unis', sector: 'Agroalimentaire - Boissons &amp; Snacks', ticker: 'PEP'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'PROCTER &amp; GAMBLE CO', isin: 'US7427181091', country: 'États-Unis', sector: 'Biens de consommation - Hygiène', ticker: 'PG'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'WALMART INC', isin: 'US9311421039', country: 'États-Unis', sector: 'Commerce de détail - Hypermarché', ticker: 'WMT'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'COSTCO WHOLESALE CORP', isin: 'US22160K1051', country: 'États-Unis', sector: 'Commerce de détail - Grossiste', ticker: 'COST'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'HOME DEPOT INC', isin: 'US4370761029', country: 'États-Unis', sector: 'Commerce de détail - Bricolage', ticker: 'HD'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'LOWE\'S COMPANIES INC', isin: 'US5486611073', country: 'États-Unis', sector: 'Commerce de détail - Bricolage', ticker: 'LOW'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'NVIDIA', isin: 'US67066G1040', country: 'États-Unis', sector: 'Technologie - Semi-conducteurs GPU', ticker: 'NVDA'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'APPLE', isin: 'US0378331005', country: 'États-Unis', sector: 'Technologie - Électronique grand public', ticker: 'AAPL'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'MICROSOFT', isin: 'US5949181045', country: 'États-Unis', sector: 'Technologie - Logiciels &amp; Cloud', ticker: 'MSFT'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'AMAZON', isin: 'US0231351067', country: 'États-Unis', sector: 'Commerce en ligne &amp; Cloud', ticker: 'AMZN'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'TESLA', isin: 'US88160R1014', country: 'États-Unis', sector: 'Automobile - Véhicules électriques', ticker: 'TSLA'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'NETFLIX', isin: 'US64110L1061', country: 'États-Unis', sector: 'Médias - Streaming vidéo', ticker: 'NFLX'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SPOTIFY', isin: 'LU1778762911', country: 'Suède', sector: 'Médias - Streaming audio', ticker: 'SPOT'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'AIRBNB', isin: 'US0090661010', country: 'États-Unis', sector: 'Services - Location vacances', ticker: 'ABNB'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'UBER TECHNOLOGIES', isin: 'US90353T1007', country: 'États-Unis', sector: 'Transport - VTC', ticker: 'UBER'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ALIBABA', isin: 'US01609W1027', country: 'Chine', sector: 'Commerce en ligne', ticker: 'BABA'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'TENCENT', isin: 'KYG875721634', country: 'Chine', sector: 'Technologie - Jeux &amp; Réseaux sociaux', ticker: '0700'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'BAIDU', isin: 'US0567521085', country: 'Chine', sector: 'Technologie - Moteur de recherche', ticker: 'BIDU'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'BOOKING HOLDINGS', isin: 'US09857L1089', country: 'États-Unis', sector: 'Voyage - Réservation en ligne', ticker: 'BKNG'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'VISA', isin: 'US92826C8394', country: 'États-Unis', sector: 'Services financiers - Paiements', ticker: 'V'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'MASTERCARD', isin: 'US57636Q1040', country: 'États-Unis', sector: 'Services financiers - Paiements', ticker: 'MA'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'PAYPAL', isin: 'US70450Y1038', country: 'États-Unis', sector: 'Services financiers - Paiements en ligne', ticker: 'PYPL'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SQUARE', isin: 'US8522341036', country: 'États-Unis', sector: 'Services financiers - Paiements', ticker: 'SQ'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SHOPIFY', isin: 'CA82509L1076', country: 'Canada', sector: 'Commerce en ligne - Plateforme', ticker: 'SHOP'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ZOOM VIDEO', isin: 'US98980L1017', country: 'États-Unis', sector: 'Technologie - Visioconférence', ticker: 'ZM'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'PALANTIR', isin: 'US69608A1088', country: 'États-Unis', sector: 'Technologie - Big Data', ticker: 'PLTR'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SNOWFLAKE', isin: 'US8334451098', country: 'États-Unis', sector: 'Technologie - Data Cloud', ticker: 'SNOW'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'DATADOG', isin: 'US23804L1035', country: 'États-Unis', sector: 'Technologie - Monitoring', ticker: 'DDOG'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SERVICENOW', isin: 'US81762P1021', country: 'États-Unis', sector: 'Technologie - Gestion services IT', ticker: 'NOW'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'CROWDSTRIKE', isin: 'US22788C1053', country: 'États-Unis', sector: 'Technologie - Cybersécurité', ticker: 'CRWD'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'PALO ALTO NETWORKS', isin: 'US6974351057', country: 'États-Unis', sector: 'Technologie - Cybersécurité', ticker: 'PANW'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'FORTINET', isin: 'US34959E1091', country: 'États-Unis', sector: 'Technologie - Cybersécurité', ticker: 'FTNT'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ZSCALER', isin: 'US98980G1022', country: 'États-Unis', sector: 'Technologie - Sécurité cloud', ticker: 'ZS'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'OKTA', isin: 'US6792951054', country: 'États-Unis', sector: 'Technologie - Gestion identités', ticker: 'OKTA'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'INTUITIVE SURGICAL', isin: 'US46120E6023', country: 'États-Unis', sector: 'Santé - Chirurgie robotique', ticker: 'ISRG'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'STRYKER CORP', isin: 'US8636671013', country: 'États-Unis', sector: 'Santé - Dispositifs médicaux', ticker: 'SYK'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'BOSTON SCIENTIFIC', isin: 'US1011211018', country: 'États-Unis', sector: 'Santé - Dispositifs médicaux', ticker: 'BSX'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'EDWARDS LIFESCIENCES', isin: 'US28176E1082', country: 'États-Unis', sector: 'Santé - Valves cardiaques', ticker: 'EW'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'REGENERON PHARMA', isin: 'US75886F1075', country: 'États-Unis', sector: 'Santé - Biotechnologie', ticker: 'REGN'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'VERTEX PHARMA', isin: 'US92532F1003', country: 'États-Unis', sector: 'Santé - Biotechnologie', ticker: 'VRTX'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'MODERNA', isin: 'US60770K1079', country: 'États-Unis', sector: 'Santé - Biotechnologie ARNm', ticker: 'MRNA'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'BIOGEN', isin: 'US09062X1037', country: 'États-Unis', sector: 'Santé - Biotechnologie neurologie', ticker: 'BIIB'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'GILEAD SCIENCES', isin: 'US3755581036', country: 'États-Unis', sector: 'Santé - Biotechnologie', ticker: 'GILD'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'AMGEN', isin: 'US0311621009', country: 'États-Unis', sector: 'Santé - Biotechnologie', ticker: 'AMGN'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ROCHE HOLDING', isin: 'CH0012032048', country: 'Suisse', sector: 'Santé - Pharmaceutique', ticker: 'ROG'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'NOVARTIS', isin: 'CH0012005267', country: 'Suisse', sector: 'Santé - Pharmaceutique', ticker: 'NOVN'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ASTRAZENECA', isin: 'GB0009895292', country: 'Royaume-Uni', sector: 'Santé - Pharmaceutique', ticker: 'AZN'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SANOFI', isin: 'FR0000120578', country: 'France', sector: 'Santé - Pharmaceutique', ticker: 'SAN'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'GSK', isin: 'GB00BJNVH456', country: 'Royaume-Uni', sector: 'Santé - Pharmaceutique', ticker: 'GSK'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'GLAXOSMITHKLINE', isin: 'GB00BJNVH456', country: 'Royaume-Uni', sector: 'Santé - Pharmaceutique', ticker: 'GSK'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SIEMENS HEALTHINEERS', isin: 'DE000SHL1006', country: 'Allemagne', sector: 'Santé - Imagerie médicale', ticker: 'SHL'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'PHILIPS', isin: 'NL0000009538', country: 'Pays-Bas', sector: 'Santé - Équipements médicaux', ticker: 'PHIA'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'MEDTRONIC', isin: 'IE00BTN1Y115', country: 'Irlande', sector: 'Santé - Dispositifs médicaux', ticker: 'MDT'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'BECTON DICKINSON', isin: 'US0758871091', country: 'États-Unis', sector: 'Santé - Dispositifs médicaux', ticker: 'BDX'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'BAXTER INTERNATIONAL', isin: 'US0718131099', country: 'États-Unis', sector: 'Santé - Produits médicaux', ticker: 'BAX'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ZIMMER BIOMET', isin: 'US98956P1021', country: 'États-Unis', sector: 'Santé - Orthopédie', ticker: 'ZBH'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'DEXCOM', isin: 'US2521311074', country: 'États-Unis', sector: 'Santé - Monitoring glucose', ticker: 'DXCM'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ILLUMINA', isin: 'US4523271090', country: 'États-Unis', sector: 'Santé - Séquençage génétique', ticker: 'ILMN'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'IDEXX LABORATORIES', isin: 'US45168D1046', country: 'États-Unis', sector: 'Santé - Diagnostic vétérinaire', ticker: 'IDXX'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'WATERS CORP', isin: 'US9418481035', country: 'États-Unis', sector: 'Santé - Instruments analytiques', ticker: 'WAT'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'METTLER-TOLEDO', isin: 'US5926881054', country: 'États-Unis', sector: 'Santé - Instruments précision', ticker: 'MTD'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'AGILENT TECHNOLOGIES', isin: 'US00846U1016', country: 'États-Unis', sector: 'Technologie - Instruments analytiques', ticker: 'A'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'WALT DISNEY', isin: 'US2546871060', country: 'États-Unis', sector: 'Médias - Divertissement', ticker: 'DIS'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'COMCAST', isin: 'US20030N1019', country: 'États-Unis', sector: 'Médias - Câble &amp; Cinéma', ticker: 'CMCSA'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'WARNER BROS DISCOVERY', isin: 'US9344231041', country: 'États-Unis', sector: 'Médias - Cinéma &amp; TV', ticker: 'WBD'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'PARAMOUNT GLOBAL', isin: 'US92556H2067', country: 'États-Unis', sector: 'Médias - Cinéma &amp; TV', ticker: 'PARA'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ACTIVISION BLIZZARD', isin: 'US00507V1098', country: 'États-Unis', sector: 'Jeux vidéo', ticker: 'ATVI'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ELECTRONIC ARTS', isin: 'US2855121099', country: 'États-Unis', sector: 'Jeux vidéo', ticker: 'EA'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'TAKE-TWO INTERACTIVE', isin: 'US8740541094', country: 'États-Unis', sector: 'Jeux vidéo', ticker: 'TTWO'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ROBLOX', isin: 'US7710491033', country: 'États-Unis', sector: 'Jeux vidéo - Plateforme', ticker: 'RBLX'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'UNITY SOFTWARE', isin: 'US91332U1016', country: 'États-Unis', sector: 'Technologie - Moteur jeux vidéo', ticker: 'U'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'AUTODESK', isin: 'US0527691069', country: 'États-Unis', sector: 'Technologie - CAD Software', ticker: 'ADSK'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'INTUIT', isin: 'US4612021034', country: 'États-Unis', sector: 'Technologie - Finance Software', ticker: 'INTU'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'WORKDAY', isin: 'US98138H1014', country: 'États-Unis', sector: 'Technologie - RH &amp; Finance Cloud', ticker: 'WDAY'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SPLUNK', isin: 'US8486371045', country: 'États-Unis', sector: 'Technologie - Data Analytics', ticker: 'SPLK'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'TWILIO', isin: 'US90138F1021', country: 'États-Unis', sector: 'Technologie - Communications API', ticker: 'TWLO'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'MONGODB', isin: 'US60937P1066', country: 'États-Unis', sector: 'Technologie - Bases de données NoSQL', ticker: 'MDB'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'CLOUDFLARE', isin: 'US18915M1071', country: 'États-Unis', sector: 'Technologie - CDN &amp; Sécurité', ticker: 'NET'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'FASTLY', isin: 'US31188V1008', country: 'États-Unis', sector: 'Technologie - Edge Computing', ticker: 'FSLY'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'DIGITAL REALTY', isin: 'US2538681030', country: 'États-Unis', sector: 'REIT - Data centers', ticker: 'DLR'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'EQUINIX', isin: 'US29444U7000', country: 'États-Unis', sector: 'REIT - Data centers', ticker: 'EQIX'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'PROLOGIS', isin: 'US74340W1036', country: 'États-Unis', sector: 'REIT - Logistique', ticker: 'PLD'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'PUBLIC STORAGE', isin: 'US74460D1090', country: 'États-Unis', sector: 'REIT - Self-storage', ticker: 'PSA'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'REALTY INCOME', isin: 'US7561091049', country: 'États-Unis', sector: 'REIT - Commercial', ticker: 'O'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SIMON PROPERTY GROUP', isin: 'US8288061091', country: 'États-Unis', sector: 'REIT - Shopping malls', ticker: 'SPG'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'VENTAS', isin: 'US92276F1003', country: 'États-Unis', sector: 'REIT - Santé', ticker: 'VTR'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'WELLTOWER', isin: 'US95040Q1040', country: 'États-Unis', sector: 'REIT - Santé', ticker: 'WELL'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'HEALTHPEAK', isin: 'US42250P1030', country: 'États-Unis', sector: 'REIT - Santé', ticker: 'PEAK'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ALEXANDRIA REAL ESTATE', isin: 'US0152711091', country: 'États-Unis', sector: 'REIT - Sciences de la vie', ticker: 'ARE'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'BOSTON PROPERTIES', isin: 'US1011211018', country: 'États-Unis', sector: 'REIT - Bureaux', ticker: 'BXP'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'VORNADO REALTY', isin: 'US9290421091', country: 'États-Unis', sector: 'REIT - Bureaux', ticker: 'VNO'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'EXTRA SPACE STORAGE', isin: 'US30225T1025', country: 'États-Unis', sector: 'REIT - Self-storage', ticker: 'EXR'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'CROWN CASTLE', isin: 'US22822V1017', country: 'États-Unis', sector: 'REIT - Antennes télécoms', ticker: 'CCI'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'AMERICAN TOWER', isin: 'US03027X1000', country: 'États-Unis', sector: 'REIT - Antennes télécoms', ticker: 'AMT'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SBA COMMUNICATIONS', isin: 'US78410G1040', country: 'États-Unis', sector: 'REIT - Antennes télécoms', ticker: 'SBAC'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'NEXTERA ENERGY', isin: 'US65339F1012', country: 'États-Unis', sector: 'Énergie - Électricité &amp; Renouvelables', ticker: 'NEE'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'DUKE ENERGY', isin: 'US26441C2044', country: 'États-Unis', sector: 'Services - Électricité', ticker: 'DUK'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SOUTHERN CO', isin: 'US8425871071', country: 'États-Unis', sector: 'Services - Électricité', ticker: 'SO'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'DOMINION ENERGY', isin: 'US25746U1097', country: 'États-Unis', sector: 'Services - Électricité &amp; Gaz', ticker: 'D'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'AMERICAN ELECTRIC POWER', isin: 'US0255371017', country: 'États-Unis', sector: 'Services - Électricité', ticker: 'AEP'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'XCEL ENERGY', isin: 'US98389B1008', country: 'États-Unis', sector: 'Services - Électricité', ticker: 'XEL'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'CONSTELLATION ENERGY', isin: 'US21037T1097', country: 'États-Unis', sector: 'Énergie - Électricité', ticker: 'CEG'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'FIRST SOLAR', isin: 'US3364331070', country: 'États-Unis', sector: 'Énergie - Panneaux solaires', ticker: 'FSLR'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ENPHASE ENERGY', isin: 'US29355A1079', country: 'États-Unis', sector: 'Énergie - Micro-onduleurs solaires', ticker: 'ENPH'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SOLAREDGE TECHNOLOGIES', isin: 'US83417M1045', country: 'États-Unis', sector: 'Énergie - Onduleurs solaires', ticker: 'SEDG'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'VESTAS WIND SYSTEMS', isin: 'DK0061539921', country: 'Danemark', sector: 'Énergie - Éoliennes', ticker: 'VWS'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ORSTED', isin: 'DK0060094928', country: 'Danemark', sector: 'Énergie - Éolien offshore', ticker: 'ORSTED'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SIEMENS GAMESA', isin: 'ES0143416115', country: 'Espagne', sector: 'Énergie - Éoliennes', ticker: 'SGRE'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'PLUG POWER', isin: 'US72919P2020', country: 'États-Unis', sector: 'Énergie - Piles à combustible', ticker: 'PLUG'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'BLOOM ENERGY', isin: 'US0937121079', country: 'États-Unis', sector: 'Énergie - Piles à combustible', ticker: 'BE'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'BALLARD POWER', isin: 'CA0585861085', country: 'Canada', sector: 'Énergie - Piles à combustible', ticker: 'BLDP'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ALBEMARLE', isin: 'US0126531013', country: 'États-Unis', sector: 'Chimie - Lithium', ticker: 'ALB'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'LIVENT', isin: 'US53814L1089', country: 'États-Unis', sector: 'Chimie - Lithium', ticker: 'LTHM'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SQM', isin: 'US8336351056', country: 'Chili', sector: 'Chimie - Lithium', ticker: 'SQM'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SOCIEDAD QUIMICA MINERA', isin: 'US8336351056', country: 'Chili', sector: 'Chimie - Lithium', ticker: 'SQM'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'FREEPORT-MCMORAN', isin: 'US35671D8570', country: 'États-Unis', sector: 'Mines - Cuivre', ticker: 'FCX'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SOUTHERN COPPER', isin: 'US84265V1052', country: 'Pérou', sector: 'Mines - Cuivre', ticker: 'SCCO'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'NEWMONT', isin: 'US6516391066', country: 'États-Unis', sector: 'Mines - Or', ticker: 'NEM'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'BARRICK GOLD', isin: 'CA0679011084', country: 'Canada', sector: 'Mines - Or', ticker: 'GOLD'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'AGNICO EAGLE MINES', isin: 'CA0084741085', country: 'Canada', sector: 'Mines - Or', ticker: 'AEM'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'FRANCO-NEVADA', isin: 'CA3518581051', country: 'Canada', sector: 'Mines - Redevances or', ticker: 'FNV'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'WHEATON PRECIOUS METALS', isin: 'CA9628791027', country: 'Canada', sector: 'Mines - Streaming métaux précieux', ticker: 'WPM'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ROYAL GOLD', isin: 'US7802871084', country: 'États-Unis', sector: 'Mines - Redevances or', ticker: 'RGLD'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'NUCOR', isin: 'US6703461052', country: 'États-Unis', sector: 'Sidérurgie - Acier', ticker: 'NUE'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'STEEL DYNAMICS', isin: 'US8581191009', country: 'États-Unis', sector: 'Sidérurgie - Acier', ticker: 'STLD'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'CLEVELAND-CLIFFS', isin: 'US1858991011', country: 'États-Unis', sector: 'Sidérurgie - Acier &amp; Fer', ticker: 'CLF'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ARCELORMITTAL', isin: 'LU1598757687', country: 'Luxembourg', sector: 'Sidérurgie - Acier', ticker: 'MT'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'AIRBUS', isin: 'NL0000235190', country: 'France', sector: 'Aéronautique - Avions', ticker: 'AIR'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'BOEING', isin: 'US0970231058', country: 'États-Unis', sector: 'Aéronautique - Avions', ticker: 'BA'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'LOCKHEED MARTIN', isin: 'US5398301094', country: 'États-Unis', sector: 'Défense - Aéronautique', ticker: 'LMT'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'RAYTHEON TECHNOLOGIES', isin: 'US75513E1010', country: 'États-Unis', sector: 'Défense - Aéronautique', ticker: 'RTX'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'NORTHROP GRUMMAN', isin: 'US6668071029', country: 'États-Unis', sector: 'Défense - Aéronautique', ticker: 'NOC'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'GENERAL DYNAMICS', isin: 'US3695501086', country: 'États-Unis', sector: 'Défense - Aéronautique', ticker: 'GD'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'L3HARRIS TECHNOLOGIES', isin: 'US5024311095', country: 'États-Unis', sector: 'Défense - Électronique', ticker: 'LHX'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'TEXTRON', isin: 'US8832031012', country: 'États-Unis', sector: 'Défense - Aéronautique', ticker: 'TXT'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'TRANSDIGM GROUP', isin: 'US8933521047', country: 'États-Unis', sector: 'Aéronautique - Composants', ticker: 'TDG'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'HOWMET AEROSPACE', isin: 'US4432011082', country: 'États-Unis', sector: 'Aéronautique - Composants', ticker: 'HWM'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SAFRAN', isin: 'FR0000073272', country: 'France', sector: 'Aéronautique - Moteurs &amp; Équipements', ticker: 'SAF'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'MTU AERO ENGINES', isin: 'DE000A0D9PT0', country: 'Allemagne', sector: 'Aéronautique - Moteurs', ticker: 'MTX'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ROLLS-ROYCE HOLDINGS', isin: 'GB00B63H8491', country: 'Royaume-Uni', sector: 'Aéronautique - Moteurs', ticker: 'RR'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'BAE SYSTEMS', isin: 'GB0002634946', country: 'Royaume-Uni', sector: 'Défense - Aéronautique', ticker: 'BA'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'LEONARDO', isin: 'IT0003856405', country: 'Italie', sector: 'Défense - Aéronautique', ticker: 'LDO'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'THALES', isin: 'FR0000121329', country: 'France', sector: 'Défense - Électronique', ticker: 'HO'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'CATERPILLAR', isin: 'US1491231015', country: 'États-Unis', sector: 'Industrie - Machines construction', ticker: 'CAT'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'DEERE &amp; CO', isin: 'US2441991054', country: 'États-Unis', sector: 'Industrie - Machines agricoles', ticker: 'DE'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'JOHN DEERE', isin: 'US2441991054', country: 'États-Unis', sector: 'Industrie - Machines agricoles', ticker: 'DE'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'PACCAR', isin: 'US6937181088', country: 'États-Unis', sector: 'Automobile - Camions', ticker: 'PCAR'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'CUMMINS', isin: 'US2310211063', country: 'États-Unis', sector: 'Industrie - Moteurs diesel', ticker: 'CMI'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'EATON', isin: 'IE00B8KQN827', country: 'Irlande', sector: 'Industrie - Équipements électriques', ticker: 'ETN'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'EMERSON ELECTRIC', isin: 'US2910111044', country: 'États-Unis', sector: 'Industrie - Automatisation', ticker: 'EMR'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ROCKWELL AUTOMATION', isin: 'US7739031091', country: 'États-Unis', sector: 'Industrie - Automatisation', ticker: 'ROK'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'PARKER-HANNIFIN', isin: 'US7010941042', country: 'États-Unis', sector: 'Industrie - Composants', ticker: 'PH'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ILLINOIS TOOL WORKS', isin: 'US4523081093', country: 'États-Unis', sector: 'Industrie - Équipements industriels', ticker: 'ITW'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'FORTIVE', isin: 'US34959E1091', country: 'États-Unis', sector: 'Industrie - Instrumentation', ticker: 'FTV'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'DOVER', isin: 'US2600031080', country: 'États-Unis', sector: 'Industrie - Équipements industriels', ticker: 'DOV'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'INGERSOLL RAND', isin: 'US45687V1061', country: 'États-Unis', sector: 'Industrie - Compresseurs', ticker: 'IR'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'XYLEM', isin: 'US98419M1009', country: 'États-Unis', sector: 'Industrie - Technologies eau', ticker: 'XYL'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'IDEX', isin: 'US45167R1041', country: 'États-Unis', sector: 'Industrie - Pompes &amp; Vannes', ticker: 'IEX'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'PENTAIR', isin: 'IE00BLS09M33', country: 'Irlande', sector: 'Industrie - Filtration eau', ticker: 'PNR'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'STANLEY BLACK &amp; DECKER', isin: 'US8545861042', country: 'États-Unis', sector: 'Industrie - Outils', ticker: 'SWK'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SNAP-ON', isin: 'US8330341012', country: 'États-Unis', sector: 'Industrie - Outils professionnels', ticker: 'SNA'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'TRANE TECHNOLOGIES', isin: 'IE00BK9ZQ967', country: 'Irlande', sector: 'Industrie - Climatisation', ticker: 'TT'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'CARRIER GLOBAL', isin: 'US14448C1045', country: 'États-Unis', sector: 'Industrie - Climatisation', ticker: 'CARR'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'JOHNSON CONTROLS', isin: 'IE00BY7QL619', country: 'Irlande', sector: 'Industrie - Bâtiments intelligents', ticker: 'JCI'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'OTIS WORLDWIDE', isin: 'US68902V1070', country: 'États-Unis', sector: 'Industrie - Ascenseurs', ticker: 'OTIS'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: '3M COMPANY', isin: 'US88579Y1010', country: 'États-Unis', sector: 'Industrie - Conglomérat', ticker: 'MMM'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'HONEYWELL', isin: 'US4385161066', country: 'États-Unis', sector: 'Industrie - Conglomérat', ticker: 'HON'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'GENERAL ELECTRIC', isin: 'US3696043013', country: 'États-Unis', sector: 'Industrie - Aéronautique', ticker: 'GE'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SIEMENS', isin: 'DE0007236101', country: 'Allemagne', sector: 'Industrie - Conglomérat', ticker: 'SIE'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ABB', isin: 'CH0012221716', country: 'Suisse', sector: 'Industrie - Automatisation', ticker: 'ABBN'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SCHNEIDER ELECTRIC', isin: 'FR0000121972', country: 'France', sector: 'Industrie - Équipements électriques', ticker: 'SU'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'LEGRAND', isin: 'FR0010307819', country: 'France', sector: 'Industrie - Équipements électriques', ticker: 'LR'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ATLAS COPCO', isin: 'SE0011166933', country: 'Suède', sector: 'Industrie - Compresseurs', ticker: 'ATCO-A'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SANDVIK', isin: 'SE0000667891', country: 'Suède', sector: 'Industrie - Outils &amp; Mines', ticker: 'SAND'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'VOLVO', isin: 'SE0000115446', country: 'Suède', sector: 'Automobile - Camions', ticker: 'VOLV-B'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SCANIA', isin: 'SE0000113250', country: 'Suède', sector: 'Automobile - Camions', ticker: 'SCVB'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'KONE', isin: 'FI0009013403', country: 'Finlande', sector: 'Industrie - Ascenseurs', ticker: 'KNEBV'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SCHINDLER', isin: 'CH0024638196', country: 'Suisse', sector: 'Industrie - Ascenseurs', ticker: 'SCHP'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ATLAS COPCO-A', isin: 'SE0011166933', country: 'Suède', sector: 'Industrie - Compresseurs', ticker: 'ATCO-A'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'SKF-B', isin: 'SE0000108227', country: 'Suède', sector: 'Industrie - Roulements', ticker: 'SKF-B'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ALFA LAVAL', isin: 'SE0000695876', country: 'Suède', sector: 'Industrie - Échangeurs thermiques', ticker: 'ALFA'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'EPIROC', isin: 'SE0011166933', country: 'Suède', sector: 'Industrie - Équipements mines', ticker: 'EPI-A'},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{name: 'ATLAS COPCO-B', isin: 'SE0015658109', country: 'Suède', sector: 'Industrie - Compresseurs', ticker: 'ATCO-B'}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const searchInput = document.getElementById('searchInput');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const suggestionsBox = document.getElementById('suggestions');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const resultDiv = document.getElementById('result');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const totalCompaniesSpan = document.getElementById('totalCompanies');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Affichage du nombre total d'entreprises</p>
+<p class="p1"><span class="Apple-converted-space">        </span>totalCompaniesSpan.textContent = shariaCompanies.length;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Recherche et affichage des suggestions</p>
+<p class="p1"><span class="Apple-converted-space">        </span>searchInput.addEventListener('input', function() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const query = this.value.toLowerCase().trim();</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (query.length &lt; 2) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>suggestionsBox.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>resultDiv.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Recherche fuzzy</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const matches = shariaCompanies.filter(company =&gt;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>company.name.toLowerCase().includes(query) ||</p>
+<p class="p1"><span class="Apple-converted-space">                </span>company.ticker.toLowerCase().includes(query) ||</p>
+<p class="p1"><span class="Apple-converted-space">                </span>company.sector.toLowerCase().includes(query)</p>
+<p class="p1"><span class="Apple-converted-space">            </span>).slice(0, 10);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (matches.length &gt; 0) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>suggestionsBox.innerHTML = matches.map(company =&gt;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>`&lt;div class="suggestion-item" onclick="selectCompany('${company.name}')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;strong&gt;${company.name}&lt;/strong&gt; (${company.ticker})</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;br&gt;&lt;small style="color: #666;"&gt;${company.sector}&lt;/small&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;`</p>
+<p class="p1"><span class="Apple-converted-space">                </span>).join('');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>suggestionsBox.style.display = 'block';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>suggestionsBox.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Recherche lors de l'appui sur Enter</p>
+<p class="p1"><span class="Apple-converted-space">        </span>searchInput.addEventListener('keypress', function(e) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (e.key === 'Enter') {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>searchCompany();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Fonction de sélection depuis les suggestions</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function selectCompany(name) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>searchInput.value = name;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>suggestionsBox.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>searchCompany();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Fonction de recherche principale</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function searchCompany() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const query = searchInput.value.toLowerCase().trim();</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!query) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>resultDiv.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const company = shariaCompanies.find(c =&gt;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>c.name.toLowerCase() === query ||</p>
+<p class="p1"><span class="Apple-converted-space">                </span>c.ticker.toLowerCase() === query ||</p>
+<p class="p1"><span class="Apple-converted-space">                </span>c.name.toLowerCase().includes(query)</p>
+<p class="p1"><span class="Apple-converted-space">            </span>);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (company) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Entreprise trouvée - Sharia compatible</p>
+<p class="p1"><span class="Apple-converted-space">                </span>resultDiv.className = 'result compatible';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>resultDiv.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h2&gt;✅ ${company.name}&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="status-badge badge-compatible"&gt;SHARIA COMPATIBLE&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="result-details"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="detail-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="detail-label"&gt;TICKER&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="detail-value"&gt;${company.ticker}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="detail-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="detail-label"&gt;ISIN&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="detail-value"&gt;${company.isin}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="detail-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="detail-label"&gt;PAYS&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="detail-value"&gt;${company.country}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="detail-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="detail-label"&gt;SECTEUR&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="detail-value"&gt;${company.sector}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>resultDiv.style.display = 'block';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Entreprise non trouvée</p>
+<p class="p1"><span class="Apple-converted-space">                </span>resultDiv.className = 'result not-found';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>resultDiv.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h2&gt;❌ Entreprise non trouvée&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="status-badge badge-not-found"&gt;PAS D'INFORMATION&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p style="margin-top: 15px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>L'entreprise "&lt;strong&gt;${searchInput.value}&lt;/strong&gt;" n'est pas dans notre base de données d'entreprises Sharia-compatibles.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p style="margin-top: 10px; font-size: 0.9em;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Cela ne signifie pas nécessairement qu'elle n'est pas conforme,<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>mais simplement que nous n'avons pas d'information validée à son sujet.</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>resultDiv.style.display = 'block';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>suggestionsBox.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Cacher les suggestions quand on clique ailleurs</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.addEventListener('click', function(e) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!searchInput.contains(e.target) &amp;&amp; !suggestionsBox.contains(e.target)) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>suggestionsBox.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
